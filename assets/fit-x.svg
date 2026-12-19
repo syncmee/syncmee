@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 228" width="960" height="228" role="img" aria-labelledby="title">
+<title id="title">fiT-X — AI fitness coach and tracker</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".3">
+    <stop stop-color="#0b1314"/><stop offset=".48" stop-color="#101c1a"/><stop offset="1" stop-color="#2b402a"/>
+  </linearGradient>
+  <linearGradient id="ink" x2=".3" y2="1">
+    <stop stop-color="#f1ffb5"/><stop offset=".52" stop-color="#ceff46"/><stop offset="1" stop-color="#94d325"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="960" height="228" rx="20"/></clipPath>
+</defs>
+<style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .index{font: bold 15px 'Courier New',monospace;letter-spacing:2.5px}
+  @media (prefers-reduced-motion:no-preference){
+    .speed{animation:run 3.6s linear infinite}
+    .arc{animation:run 28s linear infinite}
+    @keyframes run{to{stroke-dashoffset:480}}
+  }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="960" height="228" fill="url(#bg)"/>
+  <g fill="none" stroke="#bfff48" transform="translate(701 117)">
+    <circle r="166" opacity=".15"/><circle r="144" opacity=".22"/>
+    <circle r="127" opacity=".35" stroke-width="9" stroke-dasharray="1 6"/>
+    <circle r="109" opacity=".25"/>
+    <circle class="arc" r="101.86" stroke-width="3" stroke-dasharray="90 70" opacity=".65"/>
+  </g>
+  <g fill="none" stroke="#c4fa69" transform="skewX(-24)" opacity=".35">
+    <path d="M645 0v228M651 0v228M885 0v228M891 0v228" opacity=".35"/>
+    <path d="M487 68h505M493 74h440M530 170h451M430 192h532" opacity=".3"/>
+    <path class="speed" d="M448 137h486m-344-94h397m-480 143h402" stroke-dasharray="55 185" stroke-width="2"/>
+  </g>
+  <path d="M451 118h62l12-17 10 38 14-71 13 50h48m170 0h31l8-14 9 29 13-61 12 46h107" fill="none" stroke="#baff36" opacity=".8" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Track sprinter, far arm and leg -->
+  <g stroke="#15221d" stroke-linejoin="round" stroke-width="3">
+    <path fill="#85ba37" d="M700 80l47 10 34-26 3-11 13-7 10 4-6 7-6 1-3 11-32 33-11 5-49-10z"/>
+    <path fill="#77ab34" d="M680 125l-53 31-13 2-30-29-15-3 3-9 16-8 4 12 28 13 38-32z"/>
+    <path fill="url(#ink)" d="M716 67l13-12-1-10 6-14 13-6 17 6 5 13-3 6 1 10-6 1-7 10-12-2-7 13z"/>
+    <path fill="url(#ink)" d="M666 102l15-20 25-18 18-7 17 10-10 20-29 20-17 19-26-10z"/>
+    <path fill="url(#ink)" d="M721 70q-4-9-19-9l-42 2-35 21-12 2-7 6 4 3 13-2 9-5 35-10 32 6z"/>
+    <path fill="url(#ink)" d="M659 107l28 4 49-9q14-1 11 13l-29 54-6 19-11-4-3-10 12-17 8-30-43 12q-35 2-16-32z"/>
+    <path fill="#caff4b" d="M701 172l13 3 6 14 15 8 1 5h-27l-16-14zM586 105l10 11-6 10-13-2-16 9-5-4z"/>
+  </g>
+  <g fill="#15221d">
+    <path d="M728 49l5-17 14-7 16 5 5 9-21-2-10 12zM752 48l14-4-1 5zM739 69l-8-11 13 10zM674 101l36-19-20 16 16-7-22 17zM656 110l31 4 21-4-14 21-21 6-22-4zM722 119l14-8-13 24zM702 68l-10 9-20-6z"/>
+  </g>
+  <path d="M585 207h217m-181-4h72m-93-31h46m-142-19h73M609 51h59" stroke="#d6ff6d" stroke-width="2" opacity=".46"/>
+  <text x="43" y="48" class="index" fill="#c4fb47">01 / FITNESS</text>
+  <text x="38" y="137" font-size="91" font-weight="900" font-style="italic" letter-spacing="-5" fill="#f9fff4">fiT<tspan fill="#c4fb47">-X</tspan></text>
+  <text x="43" y="185" fill="#e0e9e0" font-size="25">AI fitness coach and tracker</text>
+  <path d="M899 59l23-23m-22 0h22v22" fill="none" stroke="#cbff59" stroke-width="3"/>
+</g>
+</svg>

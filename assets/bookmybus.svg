@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 228" width="960" height="228" role="img" aria-labelledby="title">
+<title id="title">BookMyBus — Route search, seat selection and tickets</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".34">
+    <stop stop-color="#0b1222"/><stop offset=".5" stop-color="#101b38"/><stop offset="1" stop-color="#264780"/>
+  </linearGradient>
+  <linearGradient id="body" x2="0" y2="1">
+    <stop stop-color="white"/><stop offset=".68" stop-color="#c6eaff"/><stop offset="1" stop-color="#73bcff"/>
+  </linearGradient>
+  <linearGradient id="glass" x2=".7" y2="1">
+    <stop stop-color="#27558b"/><stop offset="1" stop-color="#091936"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="960" height="228" rx="20"/></clipPath>
+  <g id="wheel" stroke="#071633" stroke-width="4">
+    <circle r="17" fill="#162442"/><circle r="11" fill="#bce7ff"/><circle r="3" fill="#2863b2" stroke="none"/>
+  </g>
+</defs>
+<style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .index{font: bold 15px 'Courier New',monospace;letter-spacing:2.5px}
+  @media (prefers-reduced-motion:no-preference){
+    .road{animation:drive 2s linear infinite}
+    .route{animation:drive 8s linear infinite reverse}
+    @keyframes drive{to{stroke-dashoffset:144}}
+  }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="960" height="228" fill="url(#bg)"/>
+  <circle cx="776" cy="117" r="97" fill="#448efa" opacity=".2"/>
+  <circle cx="776" cy="117" r="82" fill="#59b7ff" opacity=".17"/>
+  <g fill="#80deff" opacity=".15">
+    <path d="M468 180v-47h32v-19h22v37h18V92h13V81h21v69h24v30zM825 180v-60h21v-19h23v49h18V85h14v-9h9v9h14v39h16v-18h20v74z"/>
+  </g>
+  <g fill="none" stroke="#83ddff" stroke-width="2">
+    <path class="route" d="M497 96c50-1 35-60 96-60s63 47 123 23 78-18 106 5 43 19 49 7" stroke-dasharray="6 6"/>
+    <circle cx="496" cy="96" r="7" fill="#14284c"/>
+    <circle cx="496" cy="96" r="2" fill="#83ddff"/>
+    <path d="M871 72q-17-17-17-28a17 17 0 0 1 34 0q0 11-17 28" fill="#83ddff"/>
+    <circle cx="871" cy="44" r="6" fill="#16294d" stroke="none"/>
+  </g>
+  <path d="M450 186h510v42H450z" fill="#0d162e" opacity=".38"/>
+  <path d="M448 186h512" stroke="#72bfff" opacity=".5"/>
+  <path d="M469 203h520" stroke="#6eb4fa" stroke-width="3" stroke-dasharray="34 38" class="road"/>
+  <path d="M497 119h72m-35 11h37m-76 27h90" stroke="#88ceff" stroke-width="2" opacity=".6"/>
+  <path d="M579 160V94q0-16 16-16h187q24 0 32 17l14 33 2 34-7 9H591q-12 0-12-11" fill="url(#body)" stroke="#0a1833" stroke-width="3"/>
+  <path d="M587 116V96q0-9 10-9h178l5 37H598q-11 0-11-8M785 87q18 0 24 13l11 24h-30z" fill="url(#glass)"/>
+  <path d="M608 87l-18 32 5 4 21-36m76 0-21 37h14l21-37m95 7-6 30h7l5-23" fill="#83d8ff" opacity=".18"/>
+  <path d="M619 87v37m32-37v37m32-37v37m32-37v37m32-37v37" stroke="#0c1c3c" stroke-width="3"/>
+  <path d="M581 132c58 0 98 26 158 6l25-7-24 17c-43 28-114-6-159-3z" fill="#2065e3"/>
+  <path d="M581 151q63 0 103 11H581z" fill="#3e97ff"/>
+  <path d="M764 129h19v36h-19z" fill="#224471"/>
+  <path d="M798 137h29l1 9h-20z" fill="#fff"/><path d="M803 154h25v5h-20z" fill="#265596"/>
+  <path d="M580 130h6v13h-6z" fill="#f47353"/>
+  <path d="M811 101h18v11" fill="none" stroke="#a2e7ff" stroke-width="4"/>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#wheel" x="626" y="168"/><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#wheel" x="738" y="168"/>
+  <text x="43" y="48" class="index" fill="#81d9ff">02 / TRAVEL</text>
+  <text x="39" y="133" font-size="73" font-weight="800" letter-spacing="-4" fill="#f6faff">Book<tspan fill="#80d9ff">My</tspan>Bus</text>
+  <text x="43" y="185" fill="#d5e5f8" font-size="25">Bus booking and ticketing</text>
+  <path d="M899 59l23-23m-22 0h22v22" fill="none" stroke="#82daff" stroke-width="3"/>
+</g>
+</svg>
