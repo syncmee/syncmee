@@ -1,46 +1,52 @@
-<a href="https://github.com/syncmee"><img src="assets/blueprint.svg" width="100%" alt="Rohit Talukdar · @syncmee"></a>
+## Systems profile
 
-<h3 align="center">Python Backend Developer | Automation | AI</h3>
+p align=center
+  a href=httpswww.gitskins.comgithub-profile-readme-generatorutm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=syncmeeimg src=httpswww.gitskins.comapisectionherousername=syncmee&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F129711670%3Fu%3Dba1861ccb549404863428f375d4a18efc913ca26%26v%3D4 alt=syncmee hero visual a
+p
 
-<p align="center">
-  <a href="https://github.com/syncmee"><strong>GitHub</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/rohittalukdar"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="https://syncmee.github.io/"><strong>Portfolio</strong></a>
-</p>
+Rohit Talukdar · Frontend or full-stack engineer
 
-## Technical arsenal
+## Runtime notes
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0C2947?style=for-the-badge&amp;logo=python&amp;logoColor=FFDB62" alt="Python" height="28">
-  <img src="https://img.shields.io/badge/Flask-0C2947?style=for-the-badge&amp;logo=flask&amp;logoColor=FFFFFF" alt="Flask" height="28">
-  <img src="https://img.shields.io/badge/Django-0C2947?style=for-the-badge&amp;logo=django&amp;logoColor=57E6A2" alt="Django" height="28">
-  <img src="https://img.shields.io/badge/PostgreSQL-0C2947?style=for-the-badge&amp;logo=postgresql&amp;logoColor=95CEFF" alt="PostgreSQL" height="28">
-  <img src="https://img.shields.io/badge/Pandas-0C2947?style=for-the-badge&amp;logo=pandas&amp;logoColor=D5B8FF" alt="Pandas" height="28">
-  <img src="https://img.shields.io/badge/NumPy-0C2947?style=for-the-badge&amp;logo=numpy&amp;logoColor=70D9FF" alt="NumPy" height="28">
-  <img src="https://img.shields.io/badge/Git-0C2947?style=for-the-badge&amp;logo=git&amp;logoColor=FF835D" alt="Git" height="28">
-</p>
+precodeROLE        = Frontend or full-stack engineer
+LOCATION    = New Delhi
+PUBLIC_REPOS = 5
+COMMUNITY   = 0 followerscodepre
 
-## Featured projects
+Python Backend Developer @ EXL  Building APIs, automation tools and AI-powered applications  Flask, Django, FastAPI &amp; PostgreSQL
 
-[![fiT-X — AI fitness coach and tracker](assets/fit-x.svg)](https://github.com/syncmee/fit-X)
+## Service toolkit
 
-**[fiT-X](https://github.com/syncmee/fit-X)** turns messages like “I boxed for 45 minutes” into workout logs. A rule-based parser handles common entries when the AI service is unavailable. [See the dashboard →](https://github.com/syncmee/fit-X/blob/master/docs/screenshots/dashboard.png)
+pcodesyncmee@github~$ toolbox --listcodep
 
-[![BookMyBus — Bus booking and ticketing](assets/bookmybus.svg)](https://github.com/syncmee/bookmybus)
+p align=center
+  img src=httpswww.gitskins.comapisectionstackusername=syncmee&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F129711670%3Fu%3Dba1861ccb549404863428f375d4a18efc913ca26%26v%3D4 alt=syncmee stack visual 
+p
 
-**[BookMyBus](https://github.com/syncmee/bookmybus)** lets passengers search routes, pick a seat and get a PDF ticket by email. I built the booking and cancellation flow with Flask and PostgreSQL. [See the booking flow →](https://github.com/syncmee/bookmybus#flow-map-for-bookmybus)
+## System signals
 
-## GitHub statistics
+table
+trtd align=centerb5bbrsubrepossubtdtd align=centerb3bbrsubstarssubtdtd align=centerb146bbrsubcontributionssubtdtr
+table
 
-<p align="center">
-  <a href="https://github.com/syncmee?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=syncmee&amp;show_icons=true&amp;hide_rank=true&amp;hide=prs,issues,contribs&amp;custom_title=Public%20activity&amp;bg_color=081D38&amp;title_color=9BE6FF&amp;text_color=EAF8FF&amp;icon_color=56CDF8&amp;border_color=245C83&amp;border_radius=10&amp;card_width=354&amp;line_height=35" width="41%" alt="Total stars and commits in the past year"></a>
-  <a href="https://github.com/syncmee"><img src="https://streak-stats.demolab.com/?user=syncmee&amp;background=081D38&amp;border=245C83&amp;stroke=245C83&amp;ring=56CDF8&amp;fire=9BE6FF&amp;currStreakNum=EAF8FF&amp;currStreakLabel=9BE6FF&amp;sideNums=EAF8FF&amp;sideLabels=9BE6FF&amp;dates=B1D1EA&amp;border_radius=10" width="57%" alt="Total contributions, current streak and longest streak"></a>
-</p>
+## Reliable work
 
-## Contribution activity
+- [understory](httpsgithub.comsyncmeeunderstory) — HTML · 1 stars
+- [fit-X](httpsgithub.comsyncmeefit-X) — Python · 1 stars
+- [bookmybus](httpsgithub.comsyncmeebookmybus) — HTML · 1 stars
+- [syncmee](httpsgithub.comsyncmeesyncmee) — open source · 0 stars
+- [guess-states-of-india-python](httpsgithub.comsyncmeeguess-states-of-india-python) — Python · 0 stars
 
-<p>
-  <a href="https://github.com/syncmee"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=syncmee&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=syncmee&amp;skin=blueprint-cad&amp;mode=light" alt="Animated GitHub contribution graph for @syncmee" width="100%"></picture></a>
-</p>
+p align=center
+  img src=httpswww.gitskins.comapisectionheatmapusername=syncmee&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F129711670%3Fu%3Dba1861ccb549404863428f375d4a18efc913ca26%26v%3D4 alt=syncmee heatmap visual 
+p
 
-<sub>Contribution animation by <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a> · Architectural Blueprint CAD</sub>
+## Open a channel
+
+p align=center
+  img src=httpswww.gitskins.comapisectionsocialusername=syncmee&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F129711670%3Fu%3Dba1861ccb549404863428f375d4a18efc913ca26%26v%3D4 alt=syncmee social visual 
+p
+
+a href=httpsgithub.comsyncmeeGitHuba · a href=httpsfitness-app-b0wl.onrender.comWebsitea
+
+p align=centersubRohit Talukdar · Backend profile generated with a href=httpswww.gitskins.comgithub-profile-readme-generatorutm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=syncmeeGitSkinsasubp
